@@ -2,7 +2,7 @@
 
 An interactive credit risk dashboard prototype built for the APSSC-UKM Finance Challenge 2026 (case CFS10: FastShip).
 
-**Live demo:** https://aemishak.github.io/dhl-credit-command-centre/
+**Live demo:** https://aemishak.github.io/DHL-Credit-Command-Centre/
 
 ## Features
 - Customer portfolio with A to E credit grades
