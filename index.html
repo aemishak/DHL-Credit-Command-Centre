@@ -437,6 +437,24 @@ body{font-feature-settings:"cv11","ss01";-webkit-font-smoothing:antialiased;-moz
 .terms-strip span,#terms-strip span[style*="f-head"]{font-weight:600}
 svg text{font-size:11px;letter-spacing:0}
 th{letter-spacing:.04em}
+
+/* ===== Mobile fixes: keep every grid track inside the screen, header scrolls away on phones ===== */
+.grid>*,.panel>*,.view>*,main>*{min-width:0}
+.panel[style*="display:grid"]{grid-template-columns:minmax(0,1fr)}
+.slider-big{grid-template-columns:auto minmax(0,1fr) auto}
+.slider-big input[type=range]{min-width:0;width:100%}
+@media (max-width:900px){
+  .topbar{position:relative;top:auto}
+  .chart svg{min-width:420px}
+  .vhead{gap:10px}
+  .vhead h2{font-size:28px}
+}
+@media (max-width:420px){
+  .panel{padding:16px}
+  .kpi .val{font-size:24px}
+  .stat .v{font-size:21px}
+  .pill-val{font-size:14px}
+}
 </style>
 </head>
 <body>
